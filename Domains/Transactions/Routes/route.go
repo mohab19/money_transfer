@@ -12,7 +12,8 @@ func RegisterRoutes(app *fiber.App) {
 		var req Requests.TransferRequest
 		if err := c.BodyParser(&req); err != nil {
 			return c.Status(fiber.StatusBadRequest).JSON(fiber.Map{
-				"error": "Invalid request payload",
+				"error":   "Invalid request payload",
+				"details": err.Error(),
 			})
 		}
 
