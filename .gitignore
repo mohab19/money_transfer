@@ -2,6 +2,14 @@
 *.exe
 *.out
 *.test
+bin/
+
+# Local environment
+.env
+.env.local
+
+# Test output
+coverage.out
 
 # IDEs and editors
 .vscode/
